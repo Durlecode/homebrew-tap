@@ -15,7 +15,7 @@ cask "repo-observatory" do
   end
 
   depends_on arch: :arm64
-  depends_on macos: ">= :ventura"
+  depends_on macos: :ventura
 
   app "Repo Observatory.app"
   binary "#{appdir}/Repo Observatory.app/Contents/MacOS/repo-observatory-cli"
@@ -28,7 +28,7 @@ cask "repo-observatory" do
 
   caveats <<~EOS
     Repo Observatory is currently ad-hoc signed and not Apple-notarized.
-    If you installed without `--no-quarantine` and macOS blocks the first launch:
+    To clear macOS Gatekeeper quarantine after install or upgrade:
       xattr -cr "/Applications/Repo Observatory.app"
 
     Build provenance is published with each GitHub Release via GitHub Actions.

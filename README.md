@@ -7,7 +7,10 @@ Official Homebrew tap for [Repo Observatory](https://github.com/Durlecode/repo-o
 ### Desktop app + CLI/MCP binary
 
 ```bash
-brew install --cask --no-quarantine durlecode/tap/repo-observatory
+brew tap durlecode/tap
+brew trust durlecode/tap
+brew install --cask durlecode/tap/repo-observatory
+xattr -cr "/Applications/Repo Observatory.app"
 ```
 
 This installs `/Applications/Repo Observatory.app` and links `repo-observatory-cli` into your Homebrew `bin` directory (`PATH`).
@@ -15,21 +18,20 @@ This installs `/Applications/Repo Observatory.app` and links `repo-observatory-c
 ### Headless CLI & MCP server only
 
 ```bash
+brew tap durlecode/tap
+brew trust durlecode/tap
 brew install durlecode/tap/repo-observatory-cli
 ```
 
 ## Upgrade
 
 ```bash
-brew upgrade --cask --no-quarantine durlecode/tap/repo-observatory
+brew upgrade --cask durlecode/tap/repo-observatory
+xattr -cr "/Applications/Repo Observatory.app"
 # or CLI only:
 brew upgrade durlecode/tap/repo-observatory-cli
 ```
 
 ## Trust & Gatekeeper note
 
-Release artifacts are built publicly on GitHub Actions from tagged commits and carry GitHub Build Provenance Attestations and `SHA256SUMS.txt`. They are ad-hoc signed and not Apple-notarized yet, which is why `--no-quarantine` is shown above. If you omit it and macOS blocks the first launch:
-
-```bash
-xattr -cr "/Applications/Repo Observatory.app"
-```
+Release artifacts are built publicly on GitHub Actions from tagged commits and carry GitHub Build Provenance Attestations and `SHA256SUMS.txt`. They are ad-hoc signed and not Apple-notarized yet, so macOS Gatekeeper requires `xattr -cr "/Applications/Repo Observatory.app"` after install or upgrade.
