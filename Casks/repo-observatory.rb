@@ -1,8 +1,8 @@
 cask "repo-observatory" do
   arch arm: "aarch64"
 
-  version "0.2.0"
-  sha256 "38d30fbba5a04164c9ad31ca1108d511101e79caee05c73515c5352aeab47f39"
+  version "0.3.0"
+  sha256 "484a97c290d72676503c03d4a0636b93137dae380fa8facc5e9328b1712759d5"
 
   url "https://github.com/Durlecode/repo-observatory/releases/download/v#{version}/Repo-Observatory-#{version}-#{arch}-apple-darwin.dmg"
   name "Repo Observatory"
