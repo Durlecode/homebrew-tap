@@ -23,13 +23,24 @@ brew trust durlecode/tap
 brew install durlecode/tap/repo-observatory-cli
 ```
 
+### Online remote companion (`repo-observatory-remote`)
+
+```bash
+brew tap durlecode/tap
+brew trust durlecode/tap
+brew install durlecode/tap/repo-observatory-remote
+```
+
+Decoupled online companion (zero-write `probe`, targeted `fetch --prune`, read-only GitLab/GitHub `sync`, `refresh`, and stdio MCP server) that writes `remote-snapshot.json` for Repo Observatory v0.8.0+ while keeping the desktop app strictly offline.
+
 ## Upgrade
 
 ```bash
 brew upgrade --cask durlecode/tap/repo-observatory
 xattr -cr "/Applications/Repo Observatory.app"
-# or CLI only:
+# or CLI / remote companion only:
 brew upgrade durlecode/tap/repo-observatory-cli
+brew upgrade durlecode/tap/repo-observatory-remote
 ```
 
 ## Trust & Gatekeeper note
