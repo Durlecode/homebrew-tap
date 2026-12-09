@@ -1,13 +1,13 @@
 class RepoObservatoryCli < Formula
   desc "Headless read-only Git workspace CLI and MCP stdio server"
   homepage "https://github.com/Durlecode/repo-observatory"
-  version "0.9.1"
+  version "0.9.2"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/Durlecode/repo-observatory/releases/download/v#{version}/repo-observatory-cli-#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "7ecc37cae31f86f82f7e140ab3fa3d3bd46a021dcf23f197e07d84d6ff05d203"
+      sha256 "22e64077b8fb77798bb6589c481c5e02af1e0eed8ea574c8663850f15d5bb8ad"
     end
   end
 
