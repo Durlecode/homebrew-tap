@@ -1,24 +1,24 @@
 class RepoObservatoryRemote < Formula
   desc "Decoupled online companion for Repo Observatory: Git remote probing, targeted fetch, and read-only GitLab/GitHub sync"
   homepage "https://github.com/Durlecode/repo-observatory-remote"
-  version "0.3.0"
+  version "0.3.1"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/Durlecode/repo-observatory-remote/releases/download/v#{version}/repo-observatory-remote-#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "d9c7d36b512284b52c9791e847113fe070b27b947c10d0efbee01e13355a25fd"
+      sha256 "38bba956af56db659cef74aee6c734e95a2f41a16dbc0eafdef4546392816827"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/Durlecode/repo-observatory-remote/releases/download/v#{version}/repo-observatory-remote-#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "16ef25a8ca5f533b9d5e6149eae566a44bde29942064d2095f4e4e70c6d90bbd"
+      sha256 "60cf28e0dc3bf2c43f766143cecde8564af18110d4eff7157653888577fadcf0"
     end
     on_intel do
       url "https://github.com/Durlecode/repo-observatory-remote/releases/download/v#{version}/repo-observatory-remote-#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "19e855efb8fb96fa42617a41366f4c7037aa057337dbfa6c56c507a021b97ce8"
+      sha256 "0b41590be5d7954957837ef229d4c9b8c1cedd48eac37d4b8d5d83534b7b2d50"
     end
   end
 
